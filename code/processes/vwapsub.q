@@ -75,7 +75,7 @@ subscribe:{[]
 
 \d .
 
-vwap:([sym:`$()]spts:`float$();ssize:`int$());
+vwap:([sym:`$()]spts:`float$();ssize:`float$());
 vwaptimes:([]time:`timestamp$();vwap:());
 
 logvwapnow:{.vwapsub.logvwap[.z.p]};

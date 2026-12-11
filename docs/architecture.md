@@ -26,8 +26,8 @@ The schema definitions can be seen below and can also be viewed in the
 file tick/database.q which will be located under the directory you
 extract the TorQ and Starter Pack files to.
 
-    quote:([]time:`timestamp$(); sym:`g#`symbol$(); bid:`float$(); ask:`float$(); bsize:`long$(); asize:`long$(); mode:`char$(); ex:`symbol$())
-    trade:([]time:`timestamp$(); sym:`g#`symbol$(); price:`float$(); size:`int$(); stop:`boolean$(); cond:`char$(); ex:`symbol$())
+    quote:([]time:`timestamp$(); sym:`g#`symbol$(); bid:`float$(); ask:`float$(); bsize:`float$(); asize:`float$(); mode:`char$(); ex:`symbol$())
+    trade:([]time:`timestamp$(); sym:`g#`symbol$(); price:`float$(); size:`float$(); stop:`boolean$(); cond:`char$(); ex:`symbol$())
 
     meta quote
     c    | t f a
@@ -36,8 +36,8 @@ extract the TorQ and Starter Pack files to.
     sym  | s   g
     bid  | f    
     ask  | f    
-    bsize| j    
-    asize| j    
+    bsize| f    
+    asize| f    
     mode | c    
     ex   | s    
 
@@ -47,7 +47,7 @@ extract the TorQ and Starter Pack files to.
     time | p    
     sym  | s   g
     price| f    
-    size | i    
+    size | f    
     stop | b    
     cond | c    
     ex   | s   
