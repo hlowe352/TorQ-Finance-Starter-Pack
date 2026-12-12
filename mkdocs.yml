@@ -4,6 +4,7 @@ nav:
     - Getting Started: gettingstarted.md
     - Architecture: architecture.md
     - Have a Play: play.md
+    - Trading Engine: trading.md
 
 repo_name: 'GitHub'
 repo_url: 'https://github.com/DataIntellectTech/TorQ-Finance-Starter-Pack'
